@@ -1,4 +1,4 @@
-# Soulcast _ Votre studio, votre univers.
+# Soulcast : Votre studio, votre univers.
 
 Soulcast est un logiciel de streaming et de multistreaming gratuit, développé par SoulCreation, destiné à rendre la création de contenu accessible à tous.
 
